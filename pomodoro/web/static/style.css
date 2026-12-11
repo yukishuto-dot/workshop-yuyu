@@ -1,0 +1,144 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #303030;
+  background: #6a5cae;
+  --accent: #747ee8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  background: linear-gradient(145deg, #7773ce, #6a5cae);
+}
+
+.panel {
+  width: min(100%, 400px);
+  padding: clamp(20px, 6vw, 30px);
+  border-radius: 20px;
+  background: #f6f5fb;
+  box-shadow: 0 16px 36px #30245633;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.timer {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.timer-status {
+  margin: 0;
+  color: #565656;
+}
+
+.timer-ring {
+  display: grid;
+  width: min(100%, 200px);
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--accent) var(--remaining, 100%), #e9ebed 0);
+}
+
+.timer-value {
+  display: grid;
+  place-items: center;
+  width: 80%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 2.25rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.button {
+  padding: 12px 22px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+}
+
+.button-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #636bd4, #694a99);
+}
+
+.button-secondary {
+  color: #545ec1;
+  border-color: var(--accent);
+  background: #fff;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.button:not(:disabled) {
+  cursor: pointer;
+}
+
+.storage-error {
+  margin: 20px 0 0;
+  color: #962e2e;
+  font-size: 0.875rem;
+}
+
+.progress-card {
+  margin-top: 40px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #eae9fa;
+}
+
+.progress-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 16px 0 0;
+  text-align: center;
+}
+
+.progress-stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+
+.progress-stats dt {
+  color: #565656;
+  font-size: 0.8125rem;
+}
+
+.progress-stats dd {
+  margin: 0;
+  color: #545ec1;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
